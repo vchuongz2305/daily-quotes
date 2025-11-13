@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Danh ngôn hàng ngày",
+    "slug": "daily-quotes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f093fb",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dailyquotes.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f093fb"
+      },
+      "package": "com.dailyquotes.app"
+    },
+    "web": {
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#f093fb",
+          "resizeMode": "contain"
+        }
+      ]
+    ]
+  }
+}
+
